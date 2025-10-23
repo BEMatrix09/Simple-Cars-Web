@@ -1,0 +1,349 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+
+.the
+{
+    background-color: aliceblue;
+    text-align: center;
+}
+
+.nav_content
+{
+    height: 10vh;
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav_content h1{
+    font-size: 28px;
+    color: rgb(7, 71, 71);
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-left: 80px;
+    text-transform: capitalize;
+}
+
+.nav_url 
+{
+    margin-right: 40px;
+}
+
+.nav_url a
+{
+    color: rgb(51, 7, 7);
+    font-size: 16px;
+    margin: 6px;
+    text-decoration: none;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.homep_item
+{
+    height: 40vh;
+    width: 60vw;  
+    position: relative;
+    top: 25vh; 
+    left: 20vh;
+    padding: 30px;
+    box-sizing: border-box;
+}
+
+.homep_item h1
+{
+    color: rgb(88, 9, 60);
+    margin-bottom: 10px;
+    font-size: 40px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 13px 0px 0px;
+}
+
+.homep_item p
+{
+    color: rgb(22, 22, 44);
+    font-size: 14px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 15px 0px 0px;
+}
+
+.homepage_content
+{
+    height: 90vh;
+    width: 100%;
+    background-image: url('https://www.bmw-m.com/content/dam/bmw/marketBMW_M/www_bmw-m_com/topics/magazine-article-pool/2024/wallpaper/m-wallpaper/3-0-csl/bmw-3-0-csl-mi-05.jpg');
+    background-size: cover;
+    height: 100vh;
+}
+
+
+.home-btn
+{
+    background-color: white;
+    border-radius: 15px;
+    border-width: 0px;
+    height: 35px;
+    width: 120px;
+    font-size: 13px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+
+
+
+
+
+
+
+.fev_car
+{
+    height: 80vh;
+    width: 100%;
+    background-color: black;
+}
+
+.fev_heading
+{
+    height: 20vh;
+    width: 100%;
+    background-color: aliceblue;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.fev_heading h1
+{
+    font-size: 30px;
+    color: darkblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+}
+
+.fav_car_items
+{
+    height: 60vh;
+    width: 100%;
+    background-color:rgb(15, 4, 56);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.ind_car_item
+{
+    height: 45vh;
+    width: 24vw;
+    padding: 25px;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 2px solid white;
+    text-align: center;
+}
+.ind_car_item:hover{
+    border: none;
+
+}
+
+.ind_car_item img
+{
+    height: 30vh;
+    width: 100%;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.ind_car_item h1
+{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    margin: 10px;
+    color: rgb(80, 172, 252);
+}
+
+.ind_car_item p
+{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+
+
+
+
+
+
+.cars 
+{
+    height: 66vh;
+    width: 100%;
+}
+
+.items-heading
+{
+    height: 20vh;
+    width: 100%;
+    background-color: blanchedalmond;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.items-heading h1 
+{
+    font-size: 30px;
+    color: darkblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+}
+
+
+.cars-carts
+{
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+}
+
+.ind-cart-cars
+{
+    height: 40vh;
+    width: 22vw;
+    background-color: rgb(7, 124, 124);
+    border-radius: 30px;
+    overflow: hidden;
+    margin: 20px;
+}
+
+.ind-cart-cars img
+{
+    height: 50%;
+    width: 100%;
+
+}
+
+.ind-cart-cars h1 
+{
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 22px;
+    margin: 10px;
+    text-align: center;
+    color: white;
+}
+
+.ind-cart-cars p
+{
+    color: rgb(43, 15, 15);
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif
+}
+
+
+
+
+
+.car-form
+{
+    height: 100vh;
+    width: 100%;
+}
+
+
+
+.form-heading
+{
+    height: 30vh;
+    width: 100%;
+    background-color: aquamarine;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+
+.form-heading h1 
+{
+    font-size: 30px;
+    color: darkblue;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    text-transform: capitalize;
+}
+
+
+
+.form-forms
+{
+    height: 80vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-forms form{
+    height: 65vh;
+    width: 80vw;
+    background-color: aqua;
+    padding: 20px;
+    box-sizing: border-box;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.form-forms form:hover{
+    outline: 4px solid white;
+    outline-offset: 5px;
+}
+
+.field
+{
+    height: 5vh;
+    width: 80%;
+    margin: 10px;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 20px;
+}
+
+.field:hover{
+    border: 2px solid white;
+}
+
+.text-field
+{
+    height: 30vh;
+    width: 80%;
+    margin: 10px;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 20px;
+
+}
+
+
+
+.form-btn
+{
+    height: 7vh;
+    width: 80%;
+    margin: 10px;
+    padding: 15px;
+    box-sizing: border-box;
+    border-radius: 20px;   
+    color: white;
+    border-radius: 20px;
+    background-color: rgb(3, 42, 29);
+    border: 0px;
+    cursor: pointer;
+    font-size: 16px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+
+}
